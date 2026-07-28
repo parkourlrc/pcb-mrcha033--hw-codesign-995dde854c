@@ -4,11 +4,11 @@ This page separates repository changes from facts that are actually visible to
 a first-time visitor. Re-audit every external endpoint before a launch post and
 keep candidate-level evidence distinct from fabrication qualification.
 
-## Public state re-audited on 2026-07-21
+## Public state re-audited on 2026-07-21 (default branch updated 2026-07-28)
 
 | Surface | Verified public state |
 |---|---|
-| Repository | `mrcha033/hw-codesign`, public, default branch `master` |
+| Repository | `mrcha033/hw-codesign`, public, default branch `main` |
 | Hosted review | `https://mrcha033.github.io/hw-codesign/`, interactive 3D with 31/31 models |
 | Python package | `hw-codesign==0.1.4` on PyPI; require a clean Python 3.11 install and typed-project smoke after publication |
 | Container | Require an anonymous manifest check for `ghcr.io/mrcha033/hw-codesign:0.1.4` after publication |

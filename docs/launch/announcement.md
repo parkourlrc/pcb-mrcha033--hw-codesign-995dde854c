@@ -56,7 +56,7 @@ Repository: https://github.com/mrcha033/hw-codesign
 - [Interactive 3D review](https://mrcha033.github.io/hw-codesign/#assembly-title)
 - [PyPI package](https://pypi.org/project/hw-codesign/)
 - [v0.1.4 release assets](https://github.com/mrcha033/hw-codesign/releases/tag/v0.1.4)
-- [Validation contract](https://github.com/mrcha033/hw-codesign/blob/master/docs/validation-contract.md)
+- [Validation contract](https://github.com/mrcha033/hw-codesign/blob/main/docs/validation-contract.md)
 - [Newcomer install-reproduction issue](https://github.com/mrcha033/hw-codesign/issues/11)
 
 ## Distribution rule

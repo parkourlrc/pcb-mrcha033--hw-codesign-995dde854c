@@ -52,7 +52,7 @@ def test_canonical_product_name_and_current_repository_slug_are_not_conflated():
     assert set(metadata["project"]["urls"].values()) == {
         LIVE_REPOSITORY,
         f"{LIVE_REPOSITORY}/issues",
-        f"{LIVE_REPOSITORY}/tree/master/docs",
+        f"{LIVE_REPOSITORY}/tree/main/docs",
         "https://mrcha033.github.io/hw-codesign/#assembly-title",
     }
     assert claude_plugin["homepage"] == LIVE_REPOSITORY

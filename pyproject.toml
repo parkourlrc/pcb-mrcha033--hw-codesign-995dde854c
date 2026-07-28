@@ -30,7 +30,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/mrcha033/hw-codesign"
-Documentation = "https://github.com/mrcha033/hw-codesign/tree/master/docs"
+Documentation = "https://github.com/mrcha033/hw-codesign/tree/main/docs"
 Demo = "https://mrcha033.github.io/hw-codesign/#assembly-title"
 Repository = "https://github.com/mrcha033/hw-codesign"
 Issues = "https://github.com/mrcha033/hw-codesign/issues"
