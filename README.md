@@ -48,6 +48,11 @@ That creates and validates a typed RP2040 project. Continue to
 [generate the full demo candidate](#generate-the-demo-candidate), or run
 `hw --help` to inspect the CLI.
 
+The published package has also been independently exercised in a disposable
+Debian 13 x86-64 container with Python 3.11.15. See the
+[clean-platform reproduction report](docs/pypi-quickstart-reproduction.md) for
+the exact environment, commands, and passing output.
+
 <details>
 <summary><strong>What the public demo proves—and what remains blocked</strong></summary>
 

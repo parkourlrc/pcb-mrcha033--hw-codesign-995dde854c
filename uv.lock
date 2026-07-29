@@ -899,7 +899,7 @@ requires-dist = [
     { name = "intelhex", marker = "extra == 'zephyr'" },
     { name = "jsonschema", specifier = ">=4.23" },
     { name = "kicad-sch-api", specifier = "==0.5.6" },
-    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.0" },
+    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.0,<2" },
     { name = "packaging", marker = "extra == 'zephyr'" },
     { name = "patool", marker = "extra == 'zephyr'", specifier = ">=2.0.0" },
     { name = "progress", marker = "extra == 'zephyr'" },

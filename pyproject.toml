@@ -36,7 +36,9 @@ Repository = "https://github.com/mrcha033/hw-codesign"
 Issues = "https://github.com/mrcha033/hw-codesign/issues"
 
 [project.optional-dependencies]
-mcp = ["mcp>=1.0"]
+# mcp 2.0 removed the bundled ``mcp.server.fastmcp`` module that mcp_server.py
+# builds the server on, so keep this extra on the 1.x line.
+mcp = ["mcp>=1.0,<2"]
 cad = ["cadquery-ocp==7.9.3.1.1"]
 dev = ["pytest>=8.3", "pytest-cov>=6.0", "ruff>=0.9"]
 zephyr = [
